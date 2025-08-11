@@ -1,0 +1,725 @@
+{
+  "calculatedAt": "2025-08-11T06:59:08.920Z",
+  "totalRewardPool": 20000,
+  "maxRewardPerPerson": 2000,
+  "totalDistributed": 20000.000004,
+  "totalEligibleUsers": 119,
+  "totalEligibleRewards": 19997.935987,
+  "remainingFromPool": 2.064013,
+  "rewards": [
+    {
+      "rank": 1,
+      "address": "0:49b317b416df9c4b4fbc4f45b2357a888b7d3057aaf099d37e1bff00ad745297",
+      "totalPoints": "2411469519321",
+      "reward": 2000
+    },
+    {
+      "rank": 2,
+      "address": "0:af7cfd8fa4f90d7e221c50b3cc38a43a6b0808b3fa4c7e7a6c145bcd3983f9bd",
+      "totalPoints": "1274703954799",
+      "reward": 2000
+    },
+    {
+      "rank": 3,
+      "address": "0:a03440696da417672f2d1af0ed7698a93c3a3250b77eb2184ca3184e8189ac47",
+      "totalPoints": "133172859752",
+      "reward": 1808.899467
+    },
+    {
+      "rank": 4,
+      "address": "0:690d862d57128cae6d4c660c28200156f9e0d4d9df4c7144cdfaef843eb57f67",
+      "totalPoints": "90655807572",
+      "reward": 1231.386352
+    },
+    {
+      "rank": 5,
+      "address": "0:baa2896ac059b7e938acdf53e4e62e841ac6e5bbc3f28552c1f885f5c54f69af",
+      "totalPoints": "90502231075",
+      "reward": 1229.300308
+    },
+    {
+      "rank": 6,
+      "address": "0:afe1b432650e51878c5af0c9af5f74d94c3aa859047f79cd79056738de467378",
+      "totalPoints": "82490560772",
+      "reward": 1120.477038
+    },
+    {
+      "rank": 7,
+      "address": "0:4e03976f2f3aaf1cdbe7097535d9d8391bd827ce5140f8fe01f762631b4716da",
+      "totalPoints": "72473157979",
+      "reward": 984.409714
+    },
+    {
+      "rank": 8,
+      "address": "0:20cd748ff1a8ac326b0b9b5ae4050c44e88da37cdd45f6fb23f0d6cf90a87a66",
+      "totalPoints": "66136412747",
+      "reward": 898.337108
+    },
+    {
+      "rank": 9,
+      "address": "0:83d321c009ad946d80601062cd60e712d40fd9289da4606576f799d5e6a2a3aa",
+      "totalPoints": "54467296234",
+      "reward": 739.834402
+    },
+    {
+      "rank": 10,
+      "address": "0:a04c14d176fad69b261de3051495ed929e9ee85d14c30f99eb792a42629420a1",
+      "totalPoints": "43760787702",
+      "reward": 594.406891
+    },
+    {
+      "rank": 11,
+      "address": "0:6024ca93e2e7ab7564512e4c35341a0ea08a211f09794cceba69b14da95a9d23",
+      "totalPoints": "41158858825",
+      "reward": 559.064647
+    },
+    {
+      "rank": 12,
+      "address": "0:86d406d2ff57620c2392792cf8200353299a6d96aaa15b80a23a806865211028",
+      "totalPoints": "35066326134",
+      "reward": 476.309203
+    },
+    {
+      "rank": 13,
+      "address": "0:d3cface75770c1cede3c5ed178a4e008ceaae545709d8e9dbf92a15f902b02e5",
+      "totalPoints": "34400757669",
+      "reward": 467.268724
+    },
+    {
+      "rank": 14,
+      "address": "0:3469611613f997778086d935aa2878e0e1f7ce83dc18376f0582ca1dc6cae905",
+      "totalPoints": "32436148377",
+      "reward": 440.583251
+    },
+    {
+      "rank": 15,
+      "address": "0:a4bbe0e3e8f262b1688947ff82831c3ba02b8158a1d11687c62701ec3e710896",
+      "totalPoints": "30879182361",
+      "reward": 419.434835
+    },
+    {
+      "rank": 16,
+      "address": "0:a03bd1b9d42e1a3dedc444036705dcec1079c55e875bf4d35db4e7d26f3dc5d0",
+      "totalPoints": "28330956942",
+      "reward": 384.82205
+    },
+    {
+      "rank": 17,
+      "address": "0:f10b945dbbce1cf0f8b48a8211f3ba64fb23268010f31243473d5bd0cdbda7f2",
+      "totalPoints": "26684557040",
+      "reward": 362.458846
+    },
+    {
+      "rank": 18,
+      "address": "0:ed2e9850aba2df81022b120301ddda5d40f4a96d9d7bb6be04dada3ee477f548",
+      "totalPoints": "26432134326",
+      "reward": 359.030164
+    },
+    {
+      "rank": 19,
+      "address": "0:4ee2158fec8fc165b622fc8bc695fee104bf1688605e10df90f81e6da44d0453",
+      "totalPoints": "24698461210",
+      "reward": 335.481519
+    },
+    {
+      "rank": 20,
+      "address": "0:31dc9372007a4dbe616c21cbc592aefeab2184ccbfbe2b8df663e44dee63a794",
+      "totalPoints": "24446834704",
+      "reward": 332.063653
+    },
+    {
+      "rank": 21,
+      "address": "0:ca687777ef987c60c2e023a649c8285c760226b71b6cb2f45f25d760bfd595fc",
+      "totalPoints": "23171845183",
+      "reward": 314.74535
+    },
+    {
+      "rank": 22,
+      "address": "0:c81e7fc109f0c3750ebd3c5afbe7150851e556d4d1187a042b3d7c4250037088",
+      "totalPoints": "19676363980",
+      "reward": 267.265901
+    },
+    {
+      "rank": 23,
+      "address": "0:e9d7cc136023f2d41e2f57c8d33245cc21f786a0aee528ac46fe9032d8e20f66",
+      "totalPoints": "19479525708",
+      "reward": 264.592228
+    },
+    {
+      "rank": 24,
+      "address": "0:41e53596b1421bf0ada6a9372c65a38a3d3705353ac079402deec2a72f6ffca3",
+      "totalPoints": "16803288389",
+      "reward": 228.240645
+    },
+    {
+      "rank": 25,
+      "address": "0:c65fcb495b6bb2ffb5e63b17333edf4c622bc1a4e47e22d5fde6d8084002e40d",
+      "totalPoints": "16152776609",
+      "reward": 219.404682
+    },
+    {
+      "rank": 26,
+      "address": "0:413c639b81666157a55c2c028c57a587275f274d09ff660eed96db0c5ef47520",
+      "totalPoints": "15900611440",
+      "reward": 215.979499
+    },
+    {
+      "rank": 27,
+      "address": "0:21cd49d0ca6bd1285c61bc5a8e2afa394121bcc203478675f67523e383cfa6fd",
+      "totalPoints": "12717773147",
+      "reward": 172.746708
+    },
+    {
+      "rank": 28,
+      "address": "0:f9b6ac76b461b0a0a4bceea5919cda91b710065c7902a69313bf5b40514983e7",
+      "totalPoints": "10997784505",
+      "reward": 149.38394
+    },
+    {
+      "rank": 29,
+      "address": "0:23beaa1c6615ef66b1ae810040411c0a87e81e4322738de42f45d3117d19fbbf",
+      "totalPoints": "10864521573",
+      "reward": 147.573817
+    },
+    {
+      "rank": 30,
+      "address": "0:6ad80cd2cbe7f37ab396388ebe76346709993cccdaec0cbfc5c3a7e31945504f",
+      "totalPoints": "9627488340",
+      "reward": 130.771079
+    },
+    {
+      "rank": 31,
+      "address": "0:7b155b01c193acb483145c5164dd3a0e5b02b5ff43204ccc5d74e27dd50abd11",
+      "totalPoints": "9471792920",
+      "reward": 128.656253
+    },
+    {
+      "rank": 32,
+      "address": "0:f69cbfac707fd51e1a180b4483045e8b461a90b03f2198c1212de64a0e01279e",
+      "totalPoints": "7710476797",
+      "reward": 104.732131
+    },
+    {
+      "rank": 33,
+      "address": "0:d2afa0c4479c68bfb8830ccbb49d676ee606e72b634f0edcf9d8349ff091e8f3",
+      "totalPoints": "7036540821",
+      "reward": 95.577995
+    },
+    {
+      "rank": 34,
+      "address": "0:be953b25032c925041ba9572548d5090bbfb805f947127d620cae8dbb310c1c1",
+      "totalPoints": "6270407089",
+      "reward": 85.171529
+    },
+    {
+      "rank": 35,
+      "address": "0:818ab07ee7ceaa922a119b2a8f827f72dff195697325fe603d301c6dd812bffc",
+      "totalPoints": "5547046024",
+      "reward": 75.346047
+    },
+    {
+      "rank": 36,
+      "address": "0:2225d503ee2293e9d20333989a679fef957f679f07b5da91cfcce451deb4fc9d",
+      "totalPoints": "4753590387",
+      "reward": 64.568465
+    },
+    {
+      "rank": 37,
+      "address": "0:7b8ea115afdd1fe991afd26386b2534de52e1ae368628239f3c6c3867291ef8e",
+      "totalPoints": "4704227979",
+      "reward": 63.897971
+    },
+    {
+      "rank": 38,
+      "address": "0:dc0b744a0b092b54ffa486fc5edf245abbba037cb598c40c1459428395ee3de8",
+      "totalPoints": "4064258622",
+      "reward": 55.205207
+    },
+    {
+      "rank": 39,
+      "address": "0:807fc02e906ef4b1e9cd7cfef04eb7a2fc8989f9a247f57ca0aa636cf747feb3",
+      "totalPoints": "2881400676",
+      "reward": 39.138336
+    },
+    {
+      "rank": 40,
+      "address": "0:c232f9fc2a66d01b7c557d973f173c9f5b4005268e7b5cee52c6f6c2c6b69dad",
+      "totalPoints": "2513896269",
+      "reward": 34.146489
+    },
+    {
+      "rank": 41,
+      "address": "0:bcaa82399ac8eff0b6d708d3b32d324a57dd728a9f4c157636fd07c89c983fa2",
+      "totalPoints": "2360961180",
+      "reward": 32.069158
+    },
+    {
+      "rank": 42,
+      "address": "0:25c3ffc7df74ef55cc80b9ec10cadd667952f9137be51f6a2c130d3010369126",
+      "totalPoints": "2111145494",
+      "reward": 28.675888
+    },
+    {
+      "rank": 43,
+      "address": "0:d2335050a4214a247aed6e12dc337a13da6ca1731266b06eb2a9b1226bf89cd0",
+      "totalPoints": "2071534249",
+      "reward": 28.137844
+    },
+    {
+      "rank": 44,
+      "address": "0:76d6985b7fb89c7d5d3cc75312e1c60c096a7989266983fc00d64433c1a395b7",
+      "totalPoints": "2048068734",
+      "reward": 27.81911
+    },
+    {
+      "rank": 45,
+      "address": "0:d38b53fe8edabf89b2c8a0f6db3e1512e2c7deb6d6d8c263ed93caf62289d51b",
+      "totalPoints": "1923857862",
+      "reward": 26.131942
+    },
+    {
+      "rank": 46,
+      "address": "0:335aad79f3a0908f68c123ea81f71688e78cb967cec03465d893f876b252e838",
+      "totalPoints": "1802870479",
+      "reward": 24.488559
+    },
+    {
+      "rank": 47,
+      "address": "0:b1fae111fc49e886d6953ddac3b6a1b19e4e4551802499b86a66e0599f508ecc",
+      "totalPoints": "1756265523",
+      "reward": 23.85552
+    },
+    {
+      "rank": 48,
+      "address": "0:ec77e98cdbd32a6828388a8cce3434cf7898508790a5cd2d18a0507358da9137",
+      "totalPoints": "1404030633",
+      "reward": 19.07108
+    },
+    {
+      "rank": 49,
+      "address": "0:25421a3cebdd5f117787fe68e3812cdb0ea4bda8f6dcf928ee8775c197c25f8d",
+      "totalPoints": "929543212",
+      "reward": 12.626073
+    },
+    {
+      "rank": 50,
+      "address": "0:9b69c8fe8a8f5f90d6f98953f55d409c191ea164a7435df0596d7b17cdcbe737",
+      "totalPoints": "895778022",
+      "reward": 12.167437
+    },
+    {
+      "rank": 51,
+      "address": "0:af15fd572a3a263103f5710dd2d55fd9b22b54b5ecf181da0efff26598e51f3d",
+      "totalPoints": "764209749",
+      "reward": 10.380333
+    },
+    {
+      "rank": 52,
+      "address": "0:37968fb6e36243030e08f4bfed8c6af027be95b8aba69c7911c66d4993c6df1c",
+      "totalPoints": "752118553",
+      "reward": 10.216097
+    },
+    {
+      "rank": 53,
+      "address": "0:2989235b4bbe6ff9ed1d90e818d855fb7c207a590811fbec7c3f6404c417dae0",
+      "totalPoints": "721127834",
+      "reward": 9.795147
+    },
+    {
+      "rank": 54,
+      "address": "0:83f3e5b1ada1c059ae989b1968b92e43ac92972f9683ddbb53d0a3f2fe0934ca",
+      "totalPoints": "654722767",
+      "reward": 8.893161
+    },
+    {
+      "rank": 55,
+      "address": "0:6e99414271803920a440fbc6bf864e812f6e6e059074ea092c2abb4987b4d252",
+      "totalPoints": "638015487",
+      "reward": 8.666224
+    },
+    {
+      "rank": 56,
+      "address": "0:4be5a9a5a0339b96869a4f30ea3a9697c57b3b93aa497e460c9bb513450ee7d1",
+      "totalPoints": "584266421",
+      "reward": 7.936146
+    },
+    {
+      "rank": 57,
+      "address": "0:115553ca659631f307b575608fd0c5138dfd6d9d020120b0c9a20420372545d8",
+      "totalPoints": "524319621",
+      "reward": 7.121883
+    },
+    {
+      "rank": 58,
+      "address": "0:b684f61ac072584d6003631c61bd84a395bd57e74fe726e44625ea9dc0b7fca9",
+      "totalPoints": "487625766",
+      "reward": 6.623467
+    },
+    {
+      "rank": 59,
+      "address": "0:3e0138f2e06daef43d7c65d6674fa63c5d203b0e2664854edb720fa18dcc8f8e",
+      "totalPoints": "459536076",
+      "reward": 6.241922
+    },
+    {
+      "rank": 60,
+      "address": "0:398f4d9e6843943470aee40b54efa1c3467e5a34997148c205d27fb4d49e3122",
+      "totalPoints": "426054038",
+      "reward": 5.787132
+    },
+    {
+      "rank": 61,
+      "address": "0:a17357c8582c64bcfe7cdb9f70897f6a2e30a7d1cd99c023bd71598bdc49198b",
+      "totalPoints": "374685897",
+      "reward": 5.089394
+    },
+    {
+      "rank": 62,
+      "address": "0:82d755ad92e4b84ce4773ccb1b951714faf866a5a73263a3ce7c348e01e435ef",
+      "totalPoints": "310836173",
+      "reward": 4.222117
+    },
+    {
+      "rank": 63,
+      "address": "0:3052fbd89cfa489817eb2a5dfe291621d3968dad42931a071aad307fcb3840b7",
+      "totalPoints": "269835500",
+      "reward": 3.665201
+    },
+    {
+      "rank": 64,
+      "address": "0:99de397cc852047641ab7789474f6bc3535a7e59c5600524b81d5e0d8e4ea68e",
+      "totalPoints": "258704310",
+      "reward": 3.514005
+    },
+    {
+      "rank": 65,
+      "address": "0:29ee71155245d272af9946305e8f21959eff23a07582ebbda39d47fd8383decf",
+      "totalPoints": "247994733",
+      "reward": 3.368536
+    },
+    {
+      "rank": 66,
+      "address": "0:d954691125d19b105f38f83128af246a16e54e64ac2ddb7676ed66d86d3a7ecd",
+      "totalPoints": "243431782",
+      "reward": 3.306557
+    },
+    {
+      "rank": 67,
+      "address": "0:713edc811c9e39a6c017873cc424a1f796438e86bf549b50b66623ee366d15c7",
+      "totalPoints": "224793878",
+      "reward": 3.053396
+    },
+    {
+      "rank": 68,
+      "address": "0:95dd2aa2bf482cf57b93db25be07c26bf1a6e9f04f05f7a96426fe6c5e8ce764",
+      "totalPoints": "217548668",
+      "reward": 2.954984
+    },
+    {
+      "rank": 69,
+      "address": "0:cdc9af3e1b60db2c604b3add684e56fdea558171664d4ae0dd70ef5bb6467baa",
+      "totalPoints": "216342463",
+      "reward": 2.9386
+    },
+    {
+      "rank": 70,
+      "address": "0:c42aa4197babdb1ec9e58d002518a2b8a4774236746c692b4ad90b1703acf92d",
+      "totalPoints": "207722811",
+      "reward": 2.821518
+    },
+    {
+      "rank": 71,
+      "address": "0:4e0785e17bcb0c0ebfa1cbffeecb4ebae2274403928f8b490744c2791a6bf704",
+      "totalPoints": "174866142",
+      "reward": 2.375223
+    },
+    {
+      "rank": 72,
+      "address": "0:eb45094a468e49d746be9d46fc510edfdee795601415655f57f2e023992ee01f",
+      "totalPoints": "172423439",
+      "reward": 2.342044
+    },
+    {
+      "rank": 73,
+      "address": "0:efccf55a603d70778081b77261cbad1c3f1b15ed75be0df97aa4f83e5103928a",
+      "totalPoints": "167267797",
+      "reward": 2.272014
+    },
+    {
+      "rank": 74,
+      "address": "0:0ccf167c92e0e60154233dd435c88a945bb0519f747ccb8f35f37188bb18fc4c",
+      "totalPoints": "161722385",
+      "reward": 2.19669
+    },
+    {
+      "rank": 75,
+      "address": "0:7aa7a654d61b922699e993e553bdfa65ee9c2eac17300508b48167194977c40b",
+      "totalPoints": "154978405",
+      "reward": 2.105086
+    },
+    {
+      "rank": 76,
+      "address": "0:517a40702c0b61bc637400311b4aac90a0b0779d959999bf3195cb4ff2724099",
+      "totalPoints": "147148856",
+      "reward": 1.998737
+    },
+    {
+      "rank": 77,
+      "address": "0:99eaeb3fc62f8d1fd214d8e3a7281194434b430b055203d8f7e848653605e6e5",
+      "totalPoints": "139167525",
+      "reward": 1.890326
+    },
+    {
+      "rank": 78,
+      "address": "0:3be7987aa4c466e8a145147657f1877ce2ff7e2f1d710e5fd08327c2f372e152",
+      "totalPoints": "137562999",
+      "reward": 1.868531
+    },
+    {
+      "rank": 79,
+      "address": "0:55fcb943959174c535fc75a089e3dc5949dafe33c5902b2399ec163abdfee0c6",
+      "totalPoints": "137462400",
+      "reward": 1.867165
+    },
+    {
+      "rank": 80,
+      "address": "0:27213251c637566e4431ca17280ab3feb9f326e2df0784f3de9f41683e9d07a7",
+      "totalPoints": "134036070",
+      "reward": 1.820625
+    },
+    {
+      "rank": 81,
+      "address": "0:2ffa8e223a7f30921845d73b6903c9bfcb41e223af2542b0d6e04816eefbc21d",
+      "totalPoints": "131572728",
+      "reward": 1.787165
+    },
+    {
+      "rank": 82,
+      "address": "0:1bad9f02eaa5008307e36572f0e7809a6e69a52fd4677de9bdd3238f27e7d805",
+      "totalPoints": "129223743",
+      "reward": 1.755258
+    },
+    {
+      "rank": 83,
+      "address": "0:845746e438c2a17346dfc2449c59f136df7b3522db58f970f25b5a57463a4dfc",
+      "totalPoints": "124456233",
+      "reward": 1.690501
+    },
+    {
+      "rank": 84,
+      "address": "0:11145eead67575dc4e7743a48f30fbb955a436ed86147cb8dd602258942db7d5",
+      "totalPoints": "114836210",
+      "reward": 1.559831
+    },
+    {
+      "rank": 85,
+      "address": "0:a86733fa8a0977d2e0c8781162b656629040701778b890fe28859e6648e20b9c",
+      "totalPoints": "103960679",
+      "reward": 1.412108
+    },
+    {
+      "rank": 86,
+      "address": "0:fe147602e1a064ef9f17b0df40bb7f3b81a20441ab3a4bb9e25e6178e8670346",
+      "totalPoints": "100693274",
+      "reward": 1.367726
+    },
+    {
+      "rank": 87,
+      "address": "0:f8fc1832aa1a2a2216cc1d557e80b2d11fc7683767c96949d60454145c4bccd2",
+      "totalPoints": "99595599",
+      "reward": 1.352816
+    },
+    {
+      "rank": 88,
+      "address": "0:e40163defe4b64119d9d500611c0a8148b695c9b12cd4e2b0905d6fbc12cd7e5",
+      "totalPoints": "95323094",
+      "reward": 1.294783
+    },
+    {
+      "rank": 89,
+      "address": "0:7a58f75e4fbfa9c93ef7455680b82c84698a5f3e66fd4e8f3462e101fc41e9a4",
+      "totalPoints": "83667751",
+      "reward": 1.136467
+    },
+    {
+      "rank": 90,
+      "address": "0:275ba88cac44727b46e514fa1bab4702db478840759643b879da78f41aa490b0",
+      "totalPoints": "81974074",
+      "reward": 1.113462
+    },
+    {
+      "rank": 91,
+      "address": "0:e943613cc02b06e8e56aff90775660a4743f2046b8f5db8be1fb9ae1dda2947c",
+      "totalPoints": "81459726",
+      "reward": 1.106475
+    },
+    {
+      "rank": 92,
+      "address": "0:28cff8715a814b3cbf2fe7856aac78ea2483563ea2210c0b5f82090731f6a63d",
+      "totalPoints": "70734221",
+      "reward": 0.96079
+    },
+    {
+      "rank": 93,
+      "address": "0:118e5259e7b833f77f7196a312a6e565b9fbe29ba1cb4995d1994a826b973576",
+      "totalPoints": "64112934",
+      "reward": 0.870852
+    },
+    {
+      "rank": 94,
+      "address": "0:0eb482e6ab9e6c5f2055cd97086d3f24fe5951317e1c078fc2a87a0e5c62393e",
+      "totalPoints": "61264759",
+      "reward": 0.832165
+    },
+    {
+      "rank": 95,
+      "address": "0:edaa627a1bac4ace826e101d8a08f9c61907b45963f494b56f309d45fb2d88e3",
+      "totalPoints": "48404534",
+      "reward": 0.657483
+    },
+    {
+      "rank": 96,
+      "address": "0:ab0d225d5a73246fca5f5ceb355f9c5167f8ed9a535d063d184978eeb598b284",
+      "totalPoints": "45393379",
+      "reward": 0.616583
+    },
+    {
+      "rank": 97,
+      "address": "0:180e09737a93062b9ae7268aecefb7b297a9f27694a7266f6ad60911978b28d2",
+      "totalPoints": "37343327",
+      "reward": 0.507238
+    },
+    {
+      "rank": 98,
+      "address": "0:278ac16d28a5e5bfde9b20a1903f90ce2a0103944abe5bb9303218ff33fae212",
+      "totalPoints": "36633536",
+      "reward": 0.497597
+    },
+    {
+      "rank": 99,
+      "address": "0:0ff472026a665af3a43bce7f109d0d476f35b13e2d7fdbd7eed2708c9d32cd39",
+      "totalPoints": "28694103",
+      "reward": 0.389755
+    },
+    {
+      "rank": 100,
+      "address": "0:2f82f50f19762f0ee2e49575bd66362aec40bb4059d7745a6e9622fee679ba57",
+      "totalPoints": "24552000",
+      "reward": 0.333492
+    },
+    {
+      "rank": 101,
+      "address": "0:b7589e98e734da2c916593ed7855359d2467995208579b098a590c2267085a6d",
+      "totalPoints": "22727079",
+      "reward": 0.308704
+    },
+    {
+      "rank": 102,
+      "address": "0:cec71b678ca6cc8eb8b701ee0716f7e6d85297074c0d4175b99f53ab9f824101",
+      "totalPoints": "20294641",
+      "reward": 0.275664
+    },
+    {
+      "rank": 103,
+      "address": "0:44106052273c862eaee8bbdf602fabb5c622a2f50fdde4c3046baadd343d3390",
+      "totalPoints": "19773936",
+      "reward": 0.268591
+    },
+    {
+      "rank": 104,
+      "address": "0:8b704249e018faa59bdc356f463a7a34fc0201dbbfa7441a387be83e9fffbfc4",
+      "totalPoints": "17889978",
+      "reward": 0.243001
+    },
+    {
+      "rank": 105,
+      "address": "0:e92e2935f00df6c3b3c59f986dee78cfe4beb5503af56d6b4ec2ddbb48efa234",
+      "totalPoints": "17640892",
+      "reward": 0.239618
+    },
+    {
+      "rank": 106,
+      "address": "0:74a9951cae45eab8f43906e7b79ca158956ae56eb42a8bd4d5ae8e2d61f3636d",
+      "totalPoints": "16746339",
+      "reward": 0.227467
+    },
+    {
+      "rank": 107,
+      "address": "0:1f7336dfe808a63c5f34fa385600ec31fe566560c5c2ba0869ac036662e14ddb",
+      "totalPoints": "14608839",
+      "reward": 0.198433
+    },
+    {
+      "rank": 108,
+      "address": "0:4c40fd3b3aa54c9eeef1f2f6fed07a83221b514d026d016776a631c65a314556",
+      "totalPoints": "14383968",
+      "reward": 0.195379
+    },
+    {
+      "rank": 109,
+      "address": "0:21cfedcb1def125b02b551780de5ba4dec8b0a7b5c8d59e8f02091203dd1c8e5",
+      "totalPoints": "14236178",
+      "reward": 0.193371
+    },
+    {
+      "rank": 110,
+      "address": "0:99634b71f8c105eaeb7e46f52a0b823dc150a029b8301cfca542a19cf6036b08",
+      "totalPoints": "12718093",
+      "reward": 0.172751
+    },
+    {
+      "rank": 111,
+      "address": "0:0844743d6a16c6d1259e3aed176ebb4df756bd6e5925630bf169efd13f271f1e",
+      "totalPoints": "11952287",
+      "reward": 0.162349
+    },
+    {
+      "rank": 112,
+      "address": "0:6c31f86a108271ffeb5019c775a417443d785b44316dc4ea9f052d1749144b9d",
+      "totalPoints": "11320000",
+      "reward": 0.153761
+    },
+    {
+      "rank": 113,
+      "address": "0:8ee794e62b0ed69178fa037bec1c49e60f2eee1d3f8d9acae304f1ee4c4b08b3",
+      "totalPoints": "11262814",
+      "reward": 0.152984
+    },
+    {
+      "rank": 114,
+      "address": "0:d831edf7b738514f7c7783719e1f3775ba5af00bd08226f737bb58c63db945d1",
+      "totalPoints": "11107448",
+      "reward": 0.150874
+    },
+    {
+      "rank": 115,
+      "address": "0:c72136dd52ae8db898537f4e74c289371fb5226714010c125c1bd7a43b1e1b6f",
+      "totalPoints": "10519985",
+      "reward": 0.142894
+    },
+    {
+      "rank": 116,
+      "address": "0:914baef2bd381cbede72f4196272ca74b74fb02aabf7a52db9c0b3892b96fa1f",
+      "totalPoints": "10454400",
+      "reward": 0.142003
+    },
+    {
+      "rank": 117,
+      "address": "0:bd0e8ec82ae3423cb157975b1ebdda4745baa338feb994c6e5bcc24bfc419659",
+      "totalPoints": "10267228",
+      "reward": 0.139461
+    },
+    {
+      "rank": 118,
+      "address": "0:69bf50bfc554c9221b86aedca61a80430cb0df8d67da5407b1d3096c83835bde",
+      "totalPoints": "10088053",
+      "reward": 0.137027
+    },
+    {
+      "rank": 119,
+      "address": "0:1498c53fef80cd994fc77929ee6610bd06de3fe55eefe17deae4bf21b596559e",
+      "totalPoints": "7494000",
+      "reward": 0.101792
+    }
+  ]
+}

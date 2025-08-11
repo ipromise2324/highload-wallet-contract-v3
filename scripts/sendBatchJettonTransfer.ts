@@ -12,8 +12,8 @@ export async function run(provider: NetworkProvider) {
     const mnemonic = process.env.WALLET_MNEMONIC!.split(' ');
     const keyPair = await mnemonicToWalletKey(mnemonic);
 
-    const highloadWalletV3Address = Address.parse('0QCg05dcxHO09Ydrw-yTuexzMUa8iJmYAO4eWmyqfgVnDZ_0');
-    const hwUSDTWalletAddress = Address.parse('0QDLowH9GG1JKkBQ2m43rrQMW2Gf1M18mMD6DmW2Ig_082AE');
+    const highloadWalletV3Address = Address.parse('EQC-LbAC_8Bp_PBFwckyzZeKrY6waVsHc5RmNh8Ykokem6q7');
+    const hwUSDTWalletAddress = Address.parse('EQCFlK1P9F2Bi0NEx02HYBWdJTJnVRCmgP_Tk_NK-4_kqp-d');
     const highloadWalletV3 = provider.open(HighloadWalletV3.createFromAddress(highloadWalletV3Address));
 
     const rndShift = getRandomInt(0, maxShift);
@@ -22,18 +22,15 @@ export async function run(provider: NetworkProvider) {
 
     // Define recipient addresses
     const recipientAddresses = [
-        '0QBtvbUwvUMHWiYt85cqAjtMSTOoDCufuBEhh7m6czZTn0wF',
-        '0QBpx40sN8FHZHf6aqPo6n8qwlLrS-sVrVbnYOvQsyM05Rxc',
+        'UQChc1fIWCxkvP58259wiX9qLjCn0c2ZwCO9cVmL3EkZi0MN',
+        'UQAFYYge2EBaYIp5vNiX4AXShiLRUCQ6Z6siXZy7x8m-PXsS',
     ];
 
     const msgCount = recipientAddresses.length;
     let outMsgs: OutActionSendMsg[] = new Array(msgCount);
-    const forwardPayload = beginCell()
-        .storeUint(0, 32)
-        .storeStringTail('Test tgUSD sent — you can start testing the app now.')
-        .endCell();
-    const testUSDTAmount = 500n * 10n ** 6n;
-    const testTONAmount = toNano('0.6');
+    const forwardPayload = beginCell().storeUint(0, 32).storeStringTail('Test tgUSD sent').endCell();
+    const testUSDTAmount = 5n * 10n ** 3n;
+    const testTONAmount = 1n;
 
     const transferBodies = recipientAddresses.map((addrStr) =>
         JettonWallet.transferMessage(
